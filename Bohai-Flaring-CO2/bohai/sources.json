@@ -1,0 +1,31 @@
+{
+  "platform/platform.shp": {
+    "url": "https://raw.githubusercontent.com/Mzy452/SOF-Net/ca56ca3feee954163dadaf8193c2b684c81d9bef/Bohai%20platform/platform.shp",
+    "sha256": "d8336bc73c7eadfbd0737f4b2d3b25e4f19beb61952b9f3411cc8b54fbd793ac"
+  },
+  "platform/platform.shx": {
+    "url": "https://raw.githubusercontent.com/Mzy452/SOF-Net/ca56ca3feee954163dadaf8193c2b684c81d9bef/Bohai%20platform/platform.shx",
+    "sha256": "6556f025b111178be2a8cead7cdaa21e16e9f368d5f56e1e2c1e64f60afffa61"
+  },
+  "platform/platform.dbf": {
+    "url": "https://raw.githubusercontent.com/Mzy452/SOF-Net/ca56ca3feee954163dadaf8193c2b684c81d9bef/Bohai%20platform/platform.dbf",
+    "sha256": "4b57ba981af002040c905d16e2ac0dd590778565a2b09cbe6956f76312f6b3bf"
+  },
+  "platform/platform.prj": {
+    "url": "https://raw.githubusercontent.com/Mzy452/SOF-Net/ca56ca3feee954163dadaf8193c2b684c81d9bef/Bohai%20platform/platform.prj",
+    "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+  },
+  "platform/platform.cpg": {
+    "url": "https://raw.githubusercontent.com/Mzy452/SOF-Net/ca56ca3feee954163dadaf8193c2b684c81d9bef/Bohai%20platform/platform.cpg",
+    "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+  },
+  "worldbank_flare/Flare-Volume-Estimates-by-individual-Flare-Location-2012-2025.xlsx": {
+    "url": "https://thedocs.worldbank.org/en/doc/b34e0c054bb3fe3695e70154c28eef3f-0400072026/related/Flare-Volume-Estimates-by-individual-Flare-Location-2012-2025.xlsx",
+    "alternate_sha256": "8b6052d23c09584d5964d6549026961b5ee8529b9b882edb4073fd6e9bc40354",
+    "sha256": "8f00b83a29fbc9e08fd08575c09425ebca39c9b17de209f140db4238692c9104"
+  },
+  "external/liu2026/ez6c00344_si_001.pdf": {
+    "url": "https://api.figshare.com/v2/file/download/65221790",
+    "sha256": "29ec8ffa5ed7a0ffbeae4f5e879e2b76f00c9a0e841ba1ea84a82e054f8dd2ff"
+  }
+}

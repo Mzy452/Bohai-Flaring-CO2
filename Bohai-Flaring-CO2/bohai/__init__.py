@@ -1,0 +1,4 @@
+YEARS = list(range(2012, 2026))
+OVERLAP = list(range(2016, 2025))
+CRS = "EPSG:32650"
+SEED = 20260902
